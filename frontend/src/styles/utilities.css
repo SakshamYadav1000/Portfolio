@@ -1,0 +1,9 @@
+.container {
+  width: min(var(--container), calc(100% - var(--gutter) * 2));
+  margin-inline: auto;
+}
+.eyebrow {
+  font: 500 0.72rem/1.4 var(--font-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}

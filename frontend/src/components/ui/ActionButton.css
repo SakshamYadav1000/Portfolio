@@ -1,0 +1,28 @@
+.action-button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.72rem 1.05rem;
+  border: var(--line-heavy);
+  border-radius: var(--radius-sm);
+  font: 600 0.9rem/1 var(--font-ui);
+  text-decoration: none;
+  transition:
+    transform 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease;
+}
+.action-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-print);
+}
+.action-button--primary {
+  color: #171717;
+  background: var(--yellow);
+}
+.action-button--secondary {
+  color: var(--ink);
+  background: var(--paper);
+}

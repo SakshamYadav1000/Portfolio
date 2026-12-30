@@ -1,0 +1,25 @@
+.site-footer {
+  border-top: var(--line);
+}
+.site-footer-inner {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: 0.62rem;
+}
+.site-footer-rule {
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--ink) 25%, transparent);
+}
+.site-footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+}
+.site-footer-top:hover {
+  color: var(--ink);
+}
