@@ -83,8 +83,15 @@
 }
 
 @media (max-width: 760px) {
+  .site-header {
+    background: transparent;
+    border-bottom: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
   .site-header-inner {
-    min-height: var(--header-height);
+    min-height: 0;
     justify-content: flex-end;
   }
 

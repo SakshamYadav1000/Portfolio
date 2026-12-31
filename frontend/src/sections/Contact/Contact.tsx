@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, Linkedin, Mail, Code2 } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import "./Contact.css";
 
 const contactLinks = [
@@ -14,13 +14,6 @@ const contactLinks = [
     description: "Professional network",
     href: "https://www.linkedin.com/in/saksham-yadav-79666a258?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     icon: Linkedin,
-    external: true,
-  },
-  {
-    label: "LeetCode",
-    description: "Problem-solving practice",
-    href: "https://leetcode.com/u/SakshamYadav1000/",
-    icon: Code2,
     external: true,
   },
   {

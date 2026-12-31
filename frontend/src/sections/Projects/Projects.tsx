@@ -70,10 +70,7 @@ const upcomingProjects: UpcomingProject[] = [
 
 function SentinelArtwork() {
   return (
-    <div
-      className="project-artwork"
-      aria-label="Sentinel fraud detection interface preview"
-    >
+    <div className="project-artwork" aria-hidden="true">
       <div className="sentinel-artwork-header">
         <span className="sentinel-brand">
           <ShieldCheck size={19} aria-hidden="true" />

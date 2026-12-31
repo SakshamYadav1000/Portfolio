@@ -61,9 +61,9 @@ export function Hero() {
 
               <p className="cover-intro">
                 I build thoughtful software and explore the places where
-                engineering meets imagination. Solve the problems by code, and
-                trying to change the code into a canvas. Every project is
-                another opportunity to learn, experiment and solve problems.
+                engineering meets imagination. Solving problems by code, and
+                changing the codebase into a canvas. Every project is another
+                opportunity to learn, experiment and solve problems.
               </p>
 
               <div className="hero-actions">

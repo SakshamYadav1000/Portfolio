@@ -3,6 +3,7 @@ import "./ActionButton.css";
 
 type ActionButtonProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   children: ReactNode;
+  href: string;
   variant?: "primary" | "secondary";
 };
 

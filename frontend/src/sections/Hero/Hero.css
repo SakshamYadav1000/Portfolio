@@ -15,7 +15,7 @@
   overflow: hidden;
   background: var(--blue);
   border: var(--line-heavy);
-  box-shadow: var(--shadow-comic);
+  box-shadow: var(--shadow-print);
 }
 
 .cover-masthead {
@@ -179,7 +179,7 @@
   color: var(--ink);
   background: var(--paper);
   border: var(--line-heavy);
-  box-shadow: var(--shadow-comic);
+  box-shadow: var(--shadow-print);
 }
 
 .cover-narration {
@@ -213,7 +213,7 @@
 }
 
 .cover-action--projects {
-  box-shadow: var(--shadow-comic-small);
+  box-shadow: var(--shadow-print-small);
 }
 
 /* ABOUT BOX */
@@ -312,18 +312,6 @@
   text-align: center;
   text-transform: uppercase;
   transform: rotate(9deg);
-}
-
-.cover-art-caption {
-  position: absolute;
-  right: 2rem;
-  bottom: 1.8rem;
-  z-index: 3;
-  padding: 0.35rem 0.55rem;
-  color: var(--paper);
-  background: var(--ink);
-  border: 1px solid var(--paper);
-  font-size: 0.6rem;
 }
 
 /* TABLET */
@@ -442,10 +430,6 @@
     right: 1.5rem;
     width: clamp(5rem, 19vw, 6.5rem);
     font-size: 0.6rem;
-  }
-
-  .cover-art-caption {
-    display: none;
   }
 
   .cover-info-grid {

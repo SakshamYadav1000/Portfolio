@@ -98,10 +98,12 @@ export function SiteHeader() {
   useEffect(() => {
     if (!isHomePage) return;
 
+    let initialScrollFrame: number | null = null;
+
     const initialId = getKnownSection(window.location.hash);
 
     if (initialId) {
-      requestAnimationFrame(() => {
+      initialScrollFrame = requestAnimationFrame(() => {
         document.getElementById(initialId)?.scrollIntoView({
           behavior: "auto",
           block: "start",
@@ -181,15 +183,19 @@ export function SiteHeader() {
     window.addEventListener("popstate", syncFromHistory);
     window.addEventListener("scroll", handleScroll, { passive: true });
 
-    const timerId = settleTimerRef.current;
     return () => {
       observer.disconnect();
       window.removeEventListener("hashchange", syncFromHistory);
       window.removeEventListener("popstate", syncFromHistory);
       window.removeEventListener("scroll", handleScroll);
 
-      if (timerId !== null) {
-        window.clearTimeout(timerId);
+      if (initialScrollFrame !== null) {
+        cancelAnimationFrame(initialScrollFrame);
+      }
+
+      if (settleTimerRef.current !== null) {
+        window.clearTimeout(settleTimerRef.current);
+        settleTimerRef.current = null;
       }
     };
   }, [isHomePage]);

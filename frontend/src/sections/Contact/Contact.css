@@ -254,4 +254,10 @@
   .contact-link-arrow {
     transition: none;
   }
+
+  .contact-email-link:hover,
+  .contact-link-card:hover,
+  .contact-link-card:hover .contact-link-arrow {
+    transform: none;
+  }
 }
